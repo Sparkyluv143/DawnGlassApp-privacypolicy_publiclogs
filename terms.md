@@ -4,7 +4,7 @@ title: Terms of Use
 
 # Dawnglass – Days Counter — Terms of Use
 
-**Version 1.1** · Effective date: 2 December 2026
+**Version 1.1** · Effective date: 13 December 2026
 
 These terms are an agreement between you and **Sparkyluv**, an independent developer based in
 Eluru, Andhra Pradesh, India ("we", "us"), about your use of the Dawnglass – Days Counter app (the "App").

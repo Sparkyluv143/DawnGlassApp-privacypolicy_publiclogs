@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Dawnglass – Days Counter — Privacy Policy
 
-**Version 1.5** · Effective date: 2 December 2026
+**Version 1.5** · Effective date: 13 December 2026
 
 This policy explains how the Dawnglass – Days Counter app (the "App") handles your
 information. The App is made by **Sparkyluv**, an independent developer based in Eluru,

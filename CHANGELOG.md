@@ -92,7 +92,7 @@ The first version.
 
 ## Policy versions
 
-### 2 December 2026 — Privacy Policy version 1.5 and Terms of Use version 1.1
+### 13 December 2026 — Privacy Policy version 1.5 and Terms of Use version 1.1
 - Privacy: adds Dawnglass Focus. New on-phone data (focus sessions, allowed apps and tiles, study
   plan, free passes, subscription status, and a one-way fingerprint of payments already used to
   end a session early). New permissions, each off until you agree: usage access (app blocking
