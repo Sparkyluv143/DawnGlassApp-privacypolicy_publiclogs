@@ -4,6 +4,32 @@ What changes in each version of the app and its policies, in plain words.
 
 ## App versions
 
+### 1.2.0 — Dawnglass Focus (in testing)
+- **Dawnglass Focus** (optional, paid through Google Play): focus sessions from 25 minutes up to
+  6 hours, then 12 hours after five finished 6-hour sessions, and the 24-hour **Divine Realm**
+  after five finished 12-hour sessions.
+- During a session only the apps you allow open; Home, Back and Recents lead to a dark Focus Home
+  with a big timer, a small quote (can be turned off), the time, and tiles for Call, UPI,
+  Messages, a study app and an app for doubts, plus "More". Social media and web browsers are
+  never allowed.
+- Sessions can't be stopped for free: ending early costs ₹49 through
+  Google Play, or a free pass — one for every 7-day streak, up to 10.
+- Before every session the App shows the rules and the price of an early stop; you agree or close.
+- Try Focus free for 3 days (through Google Play; cancel before the 3 days end and you pay nothing).
+- Choose who can call you during focus (starred contacts, your contacts or no one); calls and
+  notifications from apps you didn't allow, such as WhatsApp, Instagram or Telegram, stay silent,
+  including a call already ringing when the session starts. Someone calling twice within 15 minutes
+  still gets through, and alarms always ring.
+- Over the lock screen: the time, the date and your focus time left; optionally kept lit.
+- Focus Stats (screen time per app, worked out on your phone and never saved), a weekly study
+  plan and streaks.
+- Wallpaper: on the lock screen it no longer draws a second clock under your phone's own, and sits
+  below it. An optional quiet lock-screen card shows your countdown and quote even when the lock
+  screen shows other pictures (such as Samsung Glance).
+- Still no internet access: payments go through the Google Play app.
+- Cleaner, calmer screens that use less battery: the Focus screens no longer animate in the background, and
+  the home screen shows two tiles per row on phones so names no longer break mid-word.
+
 ### 1.1.0 — in testing
 - Idle buddy: when your home screen sits idle for a while, Tikku hops and says hello — at most
   twice a day, never in battery saver. Switch it off in Wallpaper settings.
@@ -65,6 +91,21 @@ The first version.
   and "Delete all my data" erases it.
 
 ## Policy versions
+
+### 2 December 2026 — Privacy Policy version 1.5 and Terms of Use version 1.1
+- Privacy: adds Dawnglass Focus. New on-phone data (focus sessions, allowed apps and tiles, study
+  plan, free passes, subscription status, and a one-way fingerprint of payments already used to
+  end a session early). New permissions, each off until you agree: usage access (app blocking
+  during a session, reads only the name of the app in front, and Focus Stats; never saved),
+  display over other apps (covers a blocked app for a moment), Do Not Disturb (keeps notifications
+  silent and filters calls during a session) and notification access (silences calls and
+  notifications from apps you didn't allow; checks only which app posted and whether it is a call,
+  never the content); a foreground service while a session runs; plus Google Play billing and seeing the names
+  and icons of apps in your app drawer so you can choose them. Payments are handled by Google
+  Play; we receive no payment details. On a new phone a running session ends and permissions are
+  asked again. Still no internet access, nothing collected or sent.
+- Terms: new section 3A for the Focus subscription, paid early stops (₹49), free passes,
+  unlock rules, the limits of app blocking and other companies' apps.
 
 ### 23 November 2026 — Privacy Policy version 1.4
 - Adds the lock-screen timer: while a timer runs, the App keeps when it ends, whether to keep the
