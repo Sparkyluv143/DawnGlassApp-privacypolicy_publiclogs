@@ -2,11 +2,11 @@
 title: Privacy Policy
 ---
 
-# Dawnglass – Days Counter — Privacy Policy
+# Dawnglass – StudyMate — Privacy Policy
 
 **Version 1.5** · Effective date: 13 December 2026
 
-This policy explains how the Dawnglass – Days Counter app (the "App") handles your
+This policy explains how the Dawnglass – StudyMate app (the "App") handles your
 information. The App is made by **Sparkyluv**, an independent developer based in Eluru,
 Andhra Pradesh, India ("we", "us").
 

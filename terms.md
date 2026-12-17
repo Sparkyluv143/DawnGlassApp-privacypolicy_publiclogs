@@ -2,12 +2,12 @@
 title: Terms of Use
 ---
 
-# Dawnglass – Days Counter — Terms of Use
+# Dawnglass – StudyMate — Terms of Use
 
 **Version 1.1** · Effective date: 13 December 2026
 
 These terms are an agreement between you and **Sparkyluv**, an independent developer based in
-Eluru, Andhra Pradesh, India ("we", "us"), about your use of the Dawnglass – Days Counter app (the "App").
+Eluru, Andhra Pradesh, India ("we", "us"), about your use of the Dawnglass – StudyMate app (the "App").
 By installing or using the App you agree to these terms. If you don't agree,
 please don't use the App.
 

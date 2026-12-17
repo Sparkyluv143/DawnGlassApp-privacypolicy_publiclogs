@@ -1,6 +1,6 @@
-# Dawnglass – Days Counter: privacy policy and terms
+# Dawnglass – StudyMate: privacy policy and terms
 
-Public pages for the Dawnglass – Days Counter Android app, by Sparkyluv.
+Public pages for the Dawnglass – StudyMate Android app, by Sparkyluv.
 
 - Privacy policy: `index.md` (the address to give Google Play)
 - Terms of use: `terms.md`

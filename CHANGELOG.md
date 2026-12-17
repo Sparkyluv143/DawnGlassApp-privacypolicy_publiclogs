@@ -1,10 +1,12 @@
-# Dawnglass – Days Counter: update log
+# Dawnglass – StudyMate: update log
 
 What changes in each version of the app and its policies, in plain words.
 
 ## App versions
 
 ### 1.2.0 — Dawnglass Focus (in testing)
+- New name: **Dawnglass – StudyMate** (was Dawnglass – Days Counter). Same app, same
+  developer; the home-screen name stays "Dawnglass" and nothing about your data changes.
 - **Dawnglass Focus** (optional, paid through Google Play): focus sessions from 25 minutes up to
   6 hours, then 12 hours after five finished 6-hour sessions, and the 24-hour **Divine Realm**
   after five finished 12-hour sessions.
